@@ -1021,5 +1021,36 @@
       "donatePageUrl": "https://streetheartsbg.com/how-you-can-help-dogs-in-bulgaria/donations-to-help-street-dogs-in-bulgaria.html",
       "shop": "https://streetheartsbg.com/buy-the-official-street-hearts-book.html"
     }
+  },
+  {
+    "name": "Фондация Спаси Коте",
+    "city": "Бургас",
+    "address": "гр. Бургас",
+    "lat": 42.5100,
+    "lng": 27.4700,
+    "walkDays": [],
+    "walkTime": "С предварителна уговорка",
+    "walkInfo": "Фондация Спаси Коте помага на пострадали котенца — лечение, храна, кастрация и търсене на домове. Свържете се с тях чрез Facebook страницата за повече информация. DMS SAVE на 17 777.",
+    "needs": [
+      "Средства за лечение и кастрация на котки",
+      "Храна за пострадали котенца",
+      "Осиновители за спасени котки"
+    ],
+    "gallery": [
+      "images/spasikote1.jpg"
+    ],
+    "phone": "",
+    "facebook": "https://www.facebook.com/profile.php?id=61578153569500",
+    "website": "https://dmsbg.com/33518/poday-lapa-na-ulichna-kotk-dms-save/",
+    "donate": {
+      "iban": "",
+      "bic": "",
+      "bank": "",
+      "recipient": "Фондация Спаси Коте",
+      "note": "Дарение",
+      "paypal": "",
+      "revolut": "",
+      "other": "DMS SAVE на 17 777"
+    }
   }
 ]
