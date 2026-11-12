@@ -1895,7 +1895,6 @@ fetch('shelters.json').then(r => r.json()).then(data => {
   });
   applyFilters();
   setView(localStorage.getItem('shelterView') || 'map');
-  detectLocation();
   injectShelterListSchema(shelters);
 }).catch(e => {
   console.error('Failed to load shelters.json:', e);
